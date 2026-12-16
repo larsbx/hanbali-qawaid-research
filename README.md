@@ -22,3 +22,25 @@ This uses the [shared Hanbali formal kernel](https://github.com/larsbx/hanbali-f
 ## Verification
 
 Lean 4.34.1; run `lake build` to check the domain module and its closed examples. The module reports its theorem axiom dependencies. An applicability candidate is neither a juristically admitted proposition nor a final ruling.
+
+## QAW-01: conditional inventory replay
+
+Use `evaluate`, not the low-level `assess`, at the catalogue boundary.
+The expected catalogue is an external input independent of the observation list.
+The shared kernel checks ordered, duplicate-free ID equality and a nonzero version.
+The wrapper also requires matching versions, a populated maxim key, nonempty
+exception IDs and a blocked competing maxim. Missing or contested evidence
+cannot certify absence. A checked positive exception anywhere in a ready
+inventory overrides unknown rows. Evidence IDs are opaque handles, not hashes;
+neither authenticity nor completeness against history is established. Replacing
+both catalogue and observations consistently is outside this conditional theorem.
+
+[Coordinator extraction](https://github.com/larsbx/hanbali-formalization/commit/c2948158fe267f7ebb2f3ff6169c28e00ab3eb6c)
+anchors the Q127 locator and records blob at upstream
+`6df5be0b5d12bd36a0696a9052fc90b9b08e28e9`. Its nine cases, including four
+disputes, are **not** nine exceptions. The pilot has no established inventory
+and withholds. Profile 1, catalogue version 1 and all observation examples
+are synthetic test inputs only. Still needed: machine correspondence for
+exception IDs and evidence, primary witness bytes, competing-maxim precedence
+and independent replay. Leave disputed readings and authentication on the
+[final docket](https://github.com/larsbx/hanbali-formalization/issues/2).
