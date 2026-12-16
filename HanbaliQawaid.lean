@@ -125,7 +125,7 @@ theorem satisfied_anywhere (xs : List GuardState) (h : GuardState.satisfied ∈ 
 theorem applicable_exception_blocks (c : Catalogue) (r : Replay)
     (hr : Ready c r) (row : Observation) (hm : row ∈ r.rows)
     (hs : effective row = .satisfied) : evaluate c r = .exceptionApplies := by
-  rw [evaluate, if_pos hr]
+  simp only [evaluate, hr, ↓reduceIte]
   exact satisfied_anywhere _ (List.mem_map.mpr ⟨row, hm, hs⟩)
 
 theorem candidate_only_blocked (xs : List GuardState)
