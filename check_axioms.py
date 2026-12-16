@@ -5,8 +5,14 @@ import subprocess
 import sys
 from pathlib import Path
 
-EXPECTED = set(["Hanbali.Qawaid.incomplete_inventory_never_applies","Hanbali.Qawaid.explicit_exception_overrides","Hanbali.Qawaid.suspended_challenger_inert"])
-PINS = {"usul":"6df5be0b5d12bd36a0696a9052fc90b9b08e28e9","hanbaliFormalKernel":"e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e"}
+EXPECTED = set(["Hanbali.Qawaid.incomplete_inventory_never_applies","Hanbali.Qawaid.explicit_exception_overrides","Hanbali.Qawaid.suspended_challenger_inert",
+    "Hanbali.Qawaid.unready_pending",
+    "Hanbali.Qawaid.candidate_inventory_valid",
+    "Hanbali.Qawaid.satisfied_anywhere",
+    "Hanbali.Qawaid.applicable_exception_blocks",
+    "Hanbali.Qawaid.candidate_only_blocked",
+    "Hanbali.Qawaid.candidate_rows_checked"])
+PINS = {"usul":"6df5be0b5d12bd36a0696a9052fc90b9b08e28e9","hanbaliFormalKernel":"c73899225dca4ec35b4cb03d350786a784b4dc36"}
 ALLOWED = {"propext", "Quot.sound"}
 RECEIPT = re.compile(
     r"^'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])$",
